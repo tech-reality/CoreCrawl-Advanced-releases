@@ -2,7 +2,7 @@
 
 **Free, private website audits and domain checks for Mac.** CoreCrawl Advanced crawls your website and shows you what is broken, missing or holding it back: broken links, redirect chains, missing titles, repeated titles and descriptions, indexing problems and more. For anyone who looks after other people's sites, it also checks who runs a domain's registration, DNS, website and email, and keeps every client's checks together in a Client Library. It runs on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download CoreCrawl Advanced 3.0.0 (free)](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/CoreCrawl-Advanced.dmg)
+### [Download CoreCrawl Advanced 3.0.1 (free)](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/CoreCrawl-Advanced.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/CoreCrawl-Advanced-releases/)
 
@@ -26,6 +26,8 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 - Accessibility, privacy and exposed-secrets checks
 - UK cookie-consent and privacy-notice checks
 - AI crawler access and `llms.txt`
+- Server logs: which pages Googlebot and the AI crawlers are *claimed* to have fetched, read from an Apache or Nginx access log you choose (read on your Mac, totals only, not verified against the companies' address ranges)
+- Link ideas: pages that mention another page's subject without linking to it, as prompts for you to judge
 - A health score and a "Fix first" list, with every finding explained in plain English
 - A live Overview while it scans: a chart of how pages are turning out, running counts of problems and a progress bar
 - Results you can narrow to OK, Redirects, Errors or pages with issues, with a preview of any page beside them
@@ -40,7 +42,7 @@ To check the download is untouched, compare its SHA-256 checksum (in [this small
 
 ## Guides
 
-- [User Guide](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/CoreCrawl-Advanced-User-Guide.pdf) (PDF, 35 pages): every tab, what the messages mean and what to do next
+- [User Guide](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/CoreCrawl-Advanced-User-Guide.pdf) (PDF, 37 pages): every tab, what the messages mean and what to do next
 - [Start Here](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/START-HERE.pdf) (one page)
 
 ## Good to know
