@@ -2,7 +2,7 @@
 
 **Free, private website audits and domain checks for Mac.** CoreCrawl Advanced crawls your website and shows you what is broken, missing or holding it back: broken links, redirect chains, missing titles, repeated titles and descriptions, indexing problems and more. For anyone who looks after other people's sites, it also checks who runs a domain's registration, DNS, website and email, and keeps every client's checks together in a Client Library. It runs on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download CoreCrawl Advanced 3.0.1 (free)](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/CoreCrawl-Advanced.dmg)
+### [Download CoreCrawl Advanced 3.0.2 (free)](https://github.com/tech-reality/CoreCrawl-Advanced-releases/releases/latest/download/CoreCrawl-Advanced.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/CoreCrawl-Advanced-releases/)
 
